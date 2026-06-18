@@ -65,6 +65,7 @@ on-mode-changed = []
     # Layout
     alt-slash = 'layout tiles horizontal vertical'
     alt-comma = 'layout accordion horizontal vertical'
+    alt-shift-backtick = 'layout floating tiling'   # toggle focused window floating/tiling
 
     # Focus (vim hjkl)
     alt-h = 'focus left'
