@@ -48,6 +48,7 @@ on-window-detected = [
     { if = 'test %{app-bundle-id} = com.bambulab.bambu-studio',  run = 'move-node-to-workspace B' },
     { if = 'test %{app-bundle-id} = com.orcaslicer.OrcaSlicer',  run = 'move-node-to-workspace O' },
     { if = 'test %{app-bundle-id} = is.w3.tt',                   run = 'move-node-to-workspace 9' },
+    { if = 'test %{app-bundle-id} = com.anthropic.claudefordesktop', run = 'move-node-to-workspace C' },
 ]
 
 # Possible values: (qwerty|dvorak|colemak)
