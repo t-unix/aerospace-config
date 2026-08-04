@@ -38,6 +38,18 @@ persistent-workspaces = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B",
 
 on-mode-changed = []
 
+# Automatische Workspace-Zuweisung fuer neu erkannte Fenster.
+# Bundle-IDs ermitteln: `aerospace list-apps` oder
+# `mdls -name kMDItemCFBundleIdentifier -r /Applications/App.app`
+on-window-detected = [
+    { if = 'test %{app-bundle-id} = is.w3.term',                 run = 'move-node-to-workspace T' },
+    { if = 'test %{app-bundle-id} = com.apple.Safari',           run = 'move-node-to-workspace 1' },
+    { if = 'test %{app-bundle-id} = com.apple.mail',             run = 'move-node-to-workspace M' },
+    { if = 'test %{app-bundle-id} = com.bambulab.bambu-studio',  run = 'move-node-to-workspace B' },
+    { if = 'test %{app-bundle-id} = com.orcaslicer.OrcaSlicer',  run = 'move-node-to-workspace O' },
+    { if = 'test %{app-bundle-id} = is.w3.tt',                   run = 'move-node-to-workspace 9' },
+]
+
 # Possible values: (qwerty|dvorak|colemak)
 [key-mapping]
     preset = 'qwerty'
